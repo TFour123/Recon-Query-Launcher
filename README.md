@@ -3,6 +3,11 @@
 ### 项目简介
 一个为安全研究与信息收集提效的浏览器插件：输入域名后，自动生成一组高价值的检索语句，并可一键在 Google 或 Bing 中批量打开；支持自定义模板的增删改、导入导出与偏好设置。
 
+<img width="387" height="596" alt="图片" src="https://github.com/user-attachments/assets/37fe75d5-1edf-4638-8d60-975913486680" />
+
+<img width="1068" height="902" alt="图片" src="https://github.com/user-attachments/assets/309ddeae-4b8d-4b74-a417-e323ab7be6e0" />
+
+
 ### 主要功能
 - 自定义可编排的查询模板（支持占位符），一键批量打开搜索
 - 支持 Google / Bing 搜索引擎切换与默认偏好记忆
