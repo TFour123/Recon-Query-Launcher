@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Recon Query Launcher",
+  "description": "输入域名，一键生成并打开安全检索语句（支持谷歌/Bing），可自定义模板。",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Recon Query Launcher",
+    "default_popup": "pages/popup.html"
+  },
+  "options_ui": {
+    "page": "pages/options.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ]
+}
+
