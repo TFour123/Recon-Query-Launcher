@@ -18,7 +18,7 @@
 ### 安装（本地加载已解压扩展）
 1) 打开 `chrome://extensions/`
 2) 右上角开启「开发者模式」
-3) 点击「加载已解压的扩展程序」，选择整个项目文件夹：`/Users/Zhuanz1/Desktop/tools/Fir-Fetch`
+3) 点击「加载已解压的扩展程序」，选择整个项目文件夹。
 
 ### 使用
 1) 点击扩展图标打开弹窗；输入目标域名（如 `example.com`）
@@ -66,7 +66,7 @@ A productivity extension for security reconnaissance: enter a domain, compile cu
 ### Installation (Load Unpacked)
 1) Open `chrome://extensions/`
 2) Enable “Developer mode” (top-right)
-3) Click “Load unpacked” and select the project folder: `/Users/Zhuanz1/Desktop/tools/Fir-Fetch`
+3) Click “Load unpacked” and select the project folder。
 
 ### Usage
 1) Click the extension icon; enter a target domain (e.g., `example.com`)
